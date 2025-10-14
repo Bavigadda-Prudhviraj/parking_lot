@@ -1,0 +1,5 @@
+package org.prudhviraj.parking_lot.models;
+
+public class Operator extends BaseModel{
+    private String name;
+}

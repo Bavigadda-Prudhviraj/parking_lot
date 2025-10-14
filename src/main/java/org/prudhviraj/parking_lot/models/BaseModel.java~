@@ -1,0 +1,11 @@
+package org.prudhviraj.parking_lot.models;
+
+import java.util.Date;
+
+public class BaseModel {
+    private long id;
+    private Date createdAt;
+    private String createdBy;
+    private Date updatedAt;
+    private String updatedBy;
+}

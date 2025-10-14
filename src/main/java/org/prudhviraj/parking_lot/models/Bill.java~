@@ -1,0 +1,17 @@
+package org.prudhviraj.parking_lot.models;
+
+import lombok.Getter;
+import lombok.Setter;
+
+import java.util.Date;
+
+@Setter
+@Getter
+public class Bill extends BaseModel{
+    private Date exitTime;
+    private double amount;
+    private Ticket ticket;
+    private Operator operator;
+    private BillStatus billStatus;
+
+}

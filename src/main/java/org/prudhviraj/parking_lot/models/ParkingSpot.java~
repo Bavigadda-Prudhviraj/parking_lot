@@ -1,0 +1,10 @@
+package org.prudhviraj.parking_lot.models;
+
+import java.util.List;
+
+public class ParkingSpot extends BaseModel {
+    private int spotNumber;
+    private ParkingFloor parkingFloor;
+    private ParkingSpotStatus parkingSpotStatus;
+    private List<Vehicle> vehicleList;>
+}

@@ -1,0 +1,14 @@
+package org.prudhviraj.parking_lot.Mappers;
+
+import org.prudhviraj.parking_lot.dtos.IssueTicketRequestDto;
+import org.prudhviraj.parking_lot.dtos.IssueTicketResponseDto;
+import org.prudhviraj.parking_lot.models.Ticket;
+
+public class TicketMapper {
+    public static IssueTicketRequestDtoDto mapToIssueTicketRequestDto(Ticket ticket) {
+        IssueTicketResponseDto issueTicketResponseDto = new IssueTicketResponseDto();
+        issueTicketResponseDto.setTicket(ticket);
+        return issueTicketResponseDto;
+
+    }
+}
